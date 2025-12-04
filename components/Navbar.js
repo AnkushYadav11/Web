@@ -34,7 +34,7 @@ const Navbar = () => {
                     </div>
                 </div>
 
-                <div className='flex gap-[10px] items-center ml-60.5'>
+                <div className='flex gap-[10px] items-center ml-75'>
                     <button className='pt-[20px] pr-[40px] pb-[20px] pl-[40px] border-[1.5px] rounded-[20px] bg-[#7C5AC7] text-white hover:text-black hover:bg-white border-1 hover:border-none fonts'>Contact Us</button>
                     <button className='pt-[20px] pr-[40px] pb-[20px] pl-[40px] border-[1.5px] rounded-[20px] text-[#7C5AC7] bg-white fonts hover:bg-[#7C5AC7] hover:text-white'>Log In</button>
                 </div>
