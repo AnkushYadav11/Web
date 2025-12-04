@@ -1,0 +1,43 @@
+.bg {
+  background-image: url(../public/bg.png);
+  width: 600px;
+  height: 735px;
+  padding-top: 125px;
+  align-items: end;
+  overflow: hidden;
+}
+.img1 {
+  position: absolute;
+  right: 350px;
+  width: 400px;
+  height: 600px;
+}
+.img2 {
+  position: relative;
+  left: 350px;
+}
+@font-face {
+  font-family: "Lexend";
+  src: url("../fonts/Lexend-VariableFont_wght.ttf") format("truetype");
+  font-weight: 400;
+}
+
+.fonts {
+  font-family: "Lexend";
+}
+
+.content {
+  width: 30em;
+  padding-left: 30px;
+}
+
+.table {
+  width: 100%;
+}
+
+.fl {
+  width: 50%;
+}
+.fr {
+  width: 50%;
+}
