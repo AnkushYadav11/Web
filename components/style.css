@@ -16,15 +16,81 @@
   position: relative;
   left: 350px;
 }
+
+@font-face {
+  font-family: "Serif";
+  src: url("../public/fonts/DMSerifDisplay-Regular.ttf") format("truetype");
+  font-weight: 400;
+}
+.serif {
+  font-family: "Serif";
+}
+
+
+
 @font-face {
   font-family: "Lexend";
-  src: url("../fonts/Lexend-VariableFont_wght.ttf") format("truetype");
+  src: url("../public/fonts/Lexend-VariableFont_wght.ttf") format("truetype");
   font-weight: 400;
 }
 
 .fonts {
   font-family: "Lexend";
 }
+
+@font-face {
+  font-family: "Lexend-Light";
+  src: url("../public/fonts/Lexend-Light.ttf") format("truetype");
+  font-weight: 400;
+}
+.Lexend-Light{
+  font-family: "Lexend-Light";
+}
+
+@font-face {
+  font-family: "Urbanist-Medium";
+  src: url("../public/fonts/Urbanist-Medium.ttf") format("truetype");
+  font-weight: 400;
+}
+
+.Urbanist-Medium{
+  font-family: "Urbanist-Medium";
+}
+
+@font-face {
+  font-family: "Urbanist-Semibold";
+  src: url("../public/fonts/Urbanist-SemiBold.ttf") format("truetype");
+  font-weight: 400;
+}
+
+.Urbanist-Semibold{
+  font-family: "Urbanist-Semibold";
+}
+
+@font-face {
+  font-family: "Urbanist-Blod";
+  src: url("../public/fonts/Urbanist-Bold.ttf") format("truetype");
+  font-weight: 400;
+}
+
+.Urbanist-Blod{
+  font-family: "Urbanist-Blod";
+}
+
+
+@font-face {
+  font-family: "Urbanist-ExtraBold";
+  src: url("../public/fonts/Urbanist-ExtraBold.ttf") format("truetype");
+  font-weight: 400;
+}
+.Urbanist-ExtraBold{
+  font-family: "Urbanist-ExtraBold";
+}
+
+.image{
+  display: inline;
+}
+
 
 .content {
   width: 30em;
