@@ -5,7 +5,7 @@ import '@/components/style.css';
 const Navbar = () => {
     return (
         <>
-            <div className='flex pl-[50px] pr-[50px] absolute'>
+            <div className='flex pl-[50px] pr-[50px] absolute sm:'>
                 <div className='flex gap-10 pt-[30px] [&>*]:hover:text-[#7C5AC7]'>
                     <Image height={54} width={90} src={Logo} alt='logo'/>
                     <div className="relative group inline-block cursor-pointer">

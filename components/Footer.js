@@ -33,7 +33,7 @@ const Footer = () => {
                 <div className='border-1 opacity-25 mt-15 mb-10'></div>
                 <div className='fr pt-[70px] pl-[74px]'>
                     <div className='flex gap-25'>
-                        <Image height={120} width={120} src={Logo_Fotter} />
+                        <Image height={120} width={120} src={Logo_Fotter} alt='logo fotter' />
                         <span className='w-[180px] [&>*]:text-[13px]'>
                             <p className='Urbanist-Semibold mb-2'>Reach Us At</p>
                             <p className='Urbanist-Medium text-[ #FFFFFF] opacity-60'>6751 Columbia Gateway Dr.,
